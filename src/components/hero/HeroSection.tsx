@@ -118,8 +118,8 @@ export const HeroSection: React.FC = () => {
               </span>
 
               <a
-                href="/CV_Rendi_Sutendi_English%20(Full%20Stack%20v15%20EN).pdf"
-                download="CV_Rendi_Sutendi_English (Full Stack v15 EN).pdf"
+                href="/CV_Rendi_Sutendi_Fullstack_eng.pdf"
+                download="CV_Rendi_Sutendi_Fullstack_eng.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => playBambooTone(640)}
@@ -134,8 +134,8 @@ export const HeroSection: React.FC = () => {
               <span className={`text-xs select-none ${isNight ? 'text-white/30' : 'text-stone-300'}`}>•</span>
 
               <a
-                href="/CV_Rendi_Sutendi_Indonesia%20(Full%20Stack%20v15).pdf"
-                download="CV_Rendi_Sutendi_Indonesia (Full Stack v15).pdf"
+                href="/CV_Rendi_Sutendi_Fullstack%20_ID.pdf"
+                download="CV_Rendi_Sutendi_Fullstack _ID.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => playBambooTone(700)}
